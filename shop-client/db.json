@@ -1,0 +1,43 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Galaxy A52",
+      "description": "Mock product for local development",
+      "price": 29.99,
+      "preview": "/images/galaxy-a52.jpg"
+    },
+    {
+      "id": 2,
+      "title": "iPhone SE",
+      "description": "Mock product for local development",
+      "price": 8.5,
+      "preview": "/images/iphone-se.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Phone X",
+      "description": "Mock product for local development",
+      "price": 15.0,
+      "preview": "/images/phone-x.jpg"
+    }
+  ],
+  "productImages": [
+    { "id": 1, "productId": 1, "url": "/images/galaxy-a52-1.jpg" },
+    { "id": 2, "productId": 1, "url": "/images/galaxy-a52-2.jpg" },
+    { "id": 3, "productId": 2, "url": "/images/iphone-se-1.jpg" }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "productId": 1,
+      "title": "Nice phone",
+      "email": "test@mail.com",
+      "text": "Works fine."
+    }
+  ],
+  "similarLinks": [
+    { "id": 1, "aId": 1, "bId": 2 },
+    { "id": 2, "aId": 1, "bId": 3 }
+  ]
+}
